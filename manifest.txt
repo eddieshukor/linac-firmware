@@ -1,1 +1,1 @@
-KPJ_Sabah,1.0.3,KPJ_Sabah_1.0.3.bin
+KPJ_Sabah,1.0.6,KPJ_Sabah_1.0.6.bin
